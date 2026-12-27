@@ -4,10 +4,10 @@ Open tools for modding **H3VR2**, the Quest/Android game which can also be playe
 
 | | |
 |---|---|
-| **H3Lib** | A C# library for making mods: your own apps on the vendo, guns, items, Sosigs, sounds, settings. In development, not public yet. |
+| **H3Lib** | The shared base that other H3VR2 mods are built on, like BoneLib is for Bonelab. It adds next to nothing to the game by itself: you install it because a mod needs it, and mod makers use it so their mods work well together. In development, not public yet. |
 | [**Holster**](https://github.com/h3lib/holster) | A mod manager and mod loader for H3VR2 on PC, played through Venture. MIT licence. |
 
-H3Lib doesn't need Holster: its mods also work with the loader of H3VR2 Mod Manager.
+H3Lib doesn't need Holster: mods made with it also work with the loader of H3VR2 Mod Manager.
 
 Found a problem in Holster? [Open an issue](https://github.com/h3lib/holster/issues).
 
