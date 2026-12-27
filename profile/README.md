@@ -4,10 +4,10 @@ Open tools for modding **H3VR2**, the Quest/Android game which can also be playe
 
 | | |
 |---|---|
-| **H3Lib** | The shared base that other H3VR2 mods are built on, like BoneLib is for Bonelab. It adds next to nothing to the game by itself: you install it because a mod needs it, and mod makers use it so their mods work well together. In development, not public yet. |
+| **H3Lib** | The shared library that H3VR2 mods are built on. Not public yet. |
 | [**Holster**](https://github.com/h3lib/holster) | A mod manager and mod loader for H3VR2 on PC, played through Venture. MIT licence. |
 
-H3Lib doesn't need Holster: mods made with it also work with the loader of H3VR2 Mod Manager.
+H3Lib doesn't need Holster. It works with H3VR2 Mod Manager too.
 
 Found a problem in Holster? [Open an issue](https://github.com/h3lib/holster/issues).
 
