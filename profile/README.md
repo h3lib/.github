@@ -1,6 +1,6 @@
 ![H3Lib: one shared base for H3VR2 mods, in C#](banner.png)
 
-Open tools for modding **H3VR2**, the Quest/Android game, which can also be played on a PC through Venture.
+Open tools for modding **H3VR2**, the Quest/Android game which can also be played on a PC through Venture.
 
 | | |
 |---|---|
