@@ -7,7 +7,7 @@ Open tools for modding **H3VR2**, the Quest/Android game which can also be playe
 | **H3Lib** | The shared library that H3VR2 mods are built on. Not public yet. |
 | [**Holster**](https://github.com/h3lib/holster) | A mod manager and mod loader for H3VR2 on PC, played through Venture. MIT licence. |
 
-H3Lib doesn't need Holster. It works with [H3VR2 Mod Manager](https://github.com/h3lib/holster](https://github.com/ImmortalSouull/h3vr2-mod-manager) too.
+H3Lib doesn't need Holster. It works with [H3VR2 Mod Manager](https://github.com/ImmortalSouull/h3vr2-mod-manager) too.
 
 Found a problem in Holster? [Open an issue](https://github.com/h3lib/holster/issues).
 
