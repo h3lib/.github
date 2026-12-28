@@ -5,7 +5,7 @@ A universal modding platform for **H3VR2**: write a mod once, and the same file 
 | | |
 |---|---|
 | [**H3Lib**](https://github.com/h3lib/h3lib) | The platform that mods are built on, in C#. MIT licence. |
-| [**Holster**](https://github.com/h3lib/holster) | A mod manager and mod loader for H3VR2 on PC, played through Venture. MIT licence. |
+| [**Holster**](https://github.com/h3lib/holster) | A mod manager and mod loader for H3VR2 on all PC platforms. MIT licence. |
 
 **Does a mod need H3Lib?** Get `h3lib.qmod` from the [releases](https://github.com/h3lib/h3lib/releases) and install it like any other mod.
 
