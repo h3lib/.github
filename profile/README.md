@@ -1,19 +1,27 @@
 ![H3Lib: a universal modding platform for H3VR2](banner.png)
 
-A universal modding platform for **H3VR2**: write a mod once, and the same file runs in the Quest version and in [RETUBED](https://github.com/TimBuckrue/RETUBED) on PC.
+A universal modding platform for **H3VR2**. Write a mod once and run the same file everywhere.
 
-| | |
-|---|---|
-| [**H3Lib**](https://github.com/h3lib/h3lib) | The platform that mods are built on, in C#. MIT licence. |
-| [**Holster**](https://github.com/h3lib/holster) | A mod manager and mod loader for H3VR2 on PC, played through Venture. MIT licence. |
+**Supports**
 
-**Does a mod need H3Lib?** Get it from the [releases](https://github.com/h3lib/h3lib/releases): `h3lib.qmod` for the Quest version, the `.zip` for RETUBED.
+- Venture
+- [RETUBED](https://github.com/TimBuckrue/RETUBED)
+- Native Quest (not tested on a headset yet)
 
-**Want to make a mod?** Start with [your first mod](https://github.com/h3lib/h3lib/blob/main/docs/first-mod.md).
+**Planned**
 
-H3Lib doesn't need Holster. It works with [H3VR2 Mod Manager](https://github.com/ImmortalSouull/h3vr2-mod-manager) too.
+- Official PC version
 
-Both are early versions. H3Lib isn't tested on a real Quest, or in RETUBED with a real headset, yet. Found a problem? Open an issue for [H3Lib](https://github.com/h3lib/h3lib/issues) or
-[Holster](https://github.com/h3lib/holster/issues).
+## Projects
 
-Made by fans. Not affiliated with the game's developers, Venture or RETUBED.
+- [**H3Lib**](https://github.com/h3lib/h3lib) is the platform that mods are built on.
+- [**Holster**](https://github.com/h3lib/holster) is a mod manager for Venture.
+
+## Links
+
+- [Download H3Lib](https://github.com/h3lib/h3lib/releases)
+- [Make your first mod](https://github.com/h3lib/h3lib/blob/main/docs/first-mod.md)
+- [Report a problem with H3Lib](https://github.com/h3lib/h3lib/issues)
+- [Report a problem with Holster](https://github.com/h3lib/holster/issues)
+
+Both are early versions under the MIT licence. This is a fan project and isn't made by the game's developers.
