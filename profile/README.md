@@ -6,7 +6,7 @@ A universal modding platform for **H3VR2**. Write a mod once and run the same fi
 
 - [Venture](https://github.com/Villagers654/Venture)
 - [RETUBED](https://github.com/TimBuckrue/RETUBED)
-- Native Quest (not tested on a headset yet)
+- Native Quest (using [Condiment](https://github.com/cyclone018/Condiment-Standalone))
 
 **Planned**
 
