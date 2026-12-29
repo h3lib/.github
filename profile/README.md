@@ -15,7 +15,7 @@ A universal modding platform for **H3VR2**. Write a mod once and run the same fi
 ## Projects
 
 - [**H3Lib**](https://github.com/h3lib/h3lib) is the platform that mods are built on.
-- [**Holster**](https://github.com/h3lib/holster) is a mod manager for Venture.
+- [**Holster**](https://github.com/h3lib/holster) is a mod manager for Venture and RETUBED.
 
 ## Links
 
