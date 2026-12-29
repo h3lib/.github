@@ -1,6 +1,6 @@
 ![H3Lib: a universal modding platform for H3VR2](banner.png)
 
-A universal modding platform for **H3VR2**. Write a mod once and run the same file everywhere.
+A universal modding platform for **H3VR2**. Write a mod once and use it everywhere.
 
 **Supports**
 
